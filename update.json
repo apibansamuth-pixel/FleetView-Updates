@@ -1,7 +1,7 @@
 {
-  "version": "1.3.13",
-  "installerUrl": "https://github.com/apibansamuth-pixel/FleetView-Updates/releases/download/v1.3.13/FleetView-1.3.13-Setup.exe",
-  "sha256": "447fa3b53a213a7fe96c70f2e0bee4cf714b7a5e76a2d102d9cbff5ca42ae886",
-  "releaseNotes": "FleetView 1.3.13: channel window zoom and Close / Close All context menu.",
+  "version": "1.3.14",
+  "installerUrl": "https://github.com/apibansamuth-pixel/FleetView-Updates/releases/download/v1.3.14/FleetView-1.3.14-Setup.exe",
+  "sha256": "ee0654a233961a63d1019a28ea2f0c7cbebf08ad734b4f25e40f8fd1236527ee",
+  "releaseNotes": "FleetView 1.3.14: Modern UI refresh and updated application icon.",
   "mandatory": false
 }
